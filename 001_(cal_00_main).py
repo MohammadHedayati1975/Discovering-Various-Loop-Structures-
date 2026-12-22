@@ -26,8 +26,9 @@ os.environ["PATH"] += os.pathsep + 'G:/Python_Pycharm_Projects/Graphviz/bin'
 # log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\BPI Challenge 2020_ Travel Permit Data_1_all\PermitLog.xes'
 # log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\Hospital Billing - Event Log_1_all\Hospital Billing - Event Log.xes'
 # log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\Road Traffic Fine Management Process_1_all\Road_Traffic_Fine_Management_Process.xes'
-log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\Sepsis Cases - Event Log_1_all\Sepsis Cases - Event Log.xes'
+# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\Sepsis Cases - Event Log_1_all\Sepsis Cases - Event Log.xes'
 
+log_path='Sepsis Cases - Event Log.xes'
 # -------------------------------------------------
 log=pm4py.read_xes(log_path)
 file_name = os.path.basename(log_path)
