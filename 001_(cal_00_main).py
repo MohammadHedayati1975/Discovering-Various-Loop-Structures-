@@ -10,23 +10,7 @@ from tqdm import tqdm  # progressbar
 # -------------------------------------------------
 matplotlib.use('TkAgg')
 os.environ["PATH"] += os.pathsep + 'G:/Python_Pycharm_Projects/Graphviz/bin'
-# pandas.options.display.max_rows = 10000000000
-# pandas.options.display.max_columns = 1000000
 # -------------------------------------------------
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\BPI Challenge 2012_1_all\BPI_Challenge_2012.xes'
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\BPI Challenge 2013, closed problems_1_all\BPI_Challenge_2013_closed_problems.xes'
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\BPI Challenge 2013, incidents_1_all\BPI_Challenge_2013_incidents.xes'
-# -------------------------------------------------
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\BPI Challenge 2013, open problems_1_all\BPI_Challenge_2013_open_problems.xes'
-# -------------------------------------------------
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\BPI Challenge 2020_ Domestic Declarations_1_all\PBI_DomesticDeclarations.xes'
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\BPI Challenge 2020_ International Declarations_1_all\InternationalDeclarations.xes'
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\BPI Challenge 2020_ Prepaid Travel Costs_1_all\PrepaidTravelCost.xes'
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\BPI Challenge 2020_ Request For Payment_1_all\RequestForPayment.xes'
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\BPI Challenge 2020_ Travel Permit Data_1_all\PermitLog.xes'
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\Hospital Billing - Event Log_1_all\Hospital Billing - Event Log.xes'
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\Road Traffic Fine Management Process_1_all\Road_Traffic_Fine_Management_Process.xes'
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\Sepsis Cases - Event Log_1_all\Sepsis Cases - Event Log.xes'
 
 log_path='Sepsis Cases - Event Log.xes'
 # -------------------------------------------------
