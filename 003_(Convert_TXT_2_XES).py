@@ -33,6 +33,8 @@ def filter_xes(xes_path, keep_flags, output_path):
     هر <trace>...</trace> بلاک یک trace است.
     اگر keep_flags[i] == True باشد، trace i-ام نوشته می‌شود.
     """
+    os.chdir('..')
+
     with open(xes_path, "r", encoding="utf-8") as f:
         content = f.read()
 
