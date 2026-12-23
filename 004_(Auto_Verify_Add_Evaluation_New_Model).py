@@ -31,13 +31,13 @@ from pm4py.objects.petri_net.utils import petri_utils as pn_util
 
 # -------------------------------------------------
 
-os.chdir('Evaluation')
-# ACTIVITIES_FILE = r'E:\IT\PHD\Semulation\Evaluation\corresponding_activities.txt'
-ACTIVITIES_FILE = os.getcwd() +r'\corresponding_activities.txt'
 # آدرس لاگ فایلی که دنباله های نویز در آن حذف شده اند و اصلاح شده است و
 # به xes نیز تبدیل شده است را بجای لاگ اصلی استفاده می کنیم
 # LOG_FILE = r'E:\IT\PHD\Semulation\Evaluation\xes_modified_log.xes'
 LOG_FILE = os.getcwd()+r'\xes_modified_log.xes'
+os.chdir('Evaluation')
+# ACTIVITIES_FILE = r'E:\IT\PHD\Semulation\Evaluation\corresponding_activities.txt'
+ACTIVITIES_FILE = os.getcwd() +r'\corresponding_activities.txt'
 
 # -----------------------------------------
 # در زیر برای اینکه مقدار HEAD_GROUP_FILE به طور خودکار
@@ -71,16 +71,16 @@ elif '2_task_horizontal' in path_parts:
     shutil.copy2(LOG_FILE, target_path)
     os.chdir(r'Idea_result_02\2_task_horizontal')
 elif '2_task_vertical' in path_parts:
-
-    shutil.copy2(LOG_FILE, r'Idea_result_02\2_task_vertical')
+    target_path = os.getcwd() + r'\Idea_result_02\2_task_vertical'
+    shutil.copy2(LOG_FILE, target_path)
     os.chdir(r'Idea_result_02\2_task_vertical')
 elif '3_task_loop' in path_parts:
-
-    shutil.copy2(LOG_FILE, r'Idea_result_02\3_task_loop')
+    target_path = os.getcwd() + r'\Idea_result_02\3_task_loop'
+    shutil.copy2(LOG_FILE, target_path)
     os.chdir(r'Idea_result_02\3_task_loop')
 elif '3_task_vertical' in path_parts:
-
-    shutil.copy2(LOG_FILE, r'Idea_result_02\3_task_vertical')
+    target_path = os.getcwd() + r'\Idea_result_02\3_task_vertical'
+    shutil.copy2(LOG_FILE, target_path)
     os.chdir(r'Idea_result_02\3_task_vertical')
 
 # -------------------------------------------------
