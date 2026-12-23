@@ -10,24 +10,9 @@ from tqdm import tqdm  # progressbar
 # -------------------------------------------------
 matplotlib.use('TkAgg')
 os.environ["PATH"] += os.pathsep + 'G:/Python_Pycharm_Projects/Graphviz/bin'
-# pandas.options.display.max_rows = 10000000000
-# pandas.options.display.max_columns = 1000000
 # -------------------------------------------------
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\BPI Challenge 2012_1_all\BPI_Challenge_2012.xes'
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\BPI Challenge 2013, closed problems_1_all\BPI_Challenge_2013_closed_problems.xes'
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\BPI Challenge 2013, incidents_1_all\BPI_Challenge_2013_incidents.xes'
-# -------------------------------------------------
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\BPI Challenge 2013, open problems_1_all\BPI_Challenge_2013_open_problems.xes'
-# -------------------------------------------------
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\BPI Challenge 2020_ Domestic Declarations_1_all\PBI_DomesticDeclarations.xes'
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\BPI Challenge 2020_ International Declarations_1_all\InternationalDeclarations.xes'
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\BPI Challenge 2020_ Prepaid Travel Costs_1_all\PrepaidTravelCost.xes'
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\BPI Challenge 2020_ Request For Payment_1_all\RequestForPayment.xes'
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\BPI Challenge 2020_ Travel Permit Data_1_all\PermitLog.xes'
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\Hospital Billing - Event Log_1_all\Hospital Billing - Event Log.xes'
-# log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\Road Traffic Fine Management Process_1_all\Road_Traffic_Fine_Management_Process.xes'
-log_path=r'E:\IT\PHD\PHD Thesis\LOG FILES\Sepsis Cases - Event Log_1_all\Sepsis Cases - Event Log.xes'
 
+log_path='Sepsis Cases - Event Log.xes'
 # -------------------------------------------------
 log=pm4py.read_xes(log_path)
 file_name = os.path.basename(log_path)
@@ -183,15 +168,6 @@ log_activities = log.activity.unique()
 activity_to_alphabet=[]
 
 # برچسب حروف الفبا
-'''
-alphabet=['A1','B1','C1','D1','E1','F1','G1','H1','I1','J1','K1','L1','M1','N1'
-    ,'O1','P1','Q1','R1','S1','T1','U1','X1','Y1','W1','V1','Z1','A2','B2','C2','D2'
-    ,'E2','F2','G2','H2','I2','J2','K2','L2','M2','N2','O2','P2','Q2','R2','S2','T2'
-    ,'U2','X2','Y2','W2','V2','Z2','A3','B3','C3','D3','E3','F3','G3','H3','I3','J3'
-    ,'K3','L3','M3','N3','O3','P3','Q3','R3','S3','T3','U3','X3','Y3','W3','V3','Z3'
-    ,'A4','B4','C4','D4','E4','F4','G4','H4','I4','J4','K4','L4','M4','N4','O4','P4'
-    ,'Q4','R4','S4','T4','U4','X4','Y4','W4','V4','Z4']
-'''
 
 alphabet = 'ABCDEFGHIJKLMNOPQRSTUXYWVZabcdefghijklmnopqrstuxywvz'
 for i in tqdm(range(len(log.activity.unique())),desc='Changing correspond activity name with alphabet'):
